@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Allocato AI - Loading</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#424754",
+                        "on-tertiary-fixed-variant": "#783200",
+                        "inverse-primary": "#adc6ff",
+                        "secondary-fixed-dim": "#4edea3",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#fefcff",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#ffdbca",
+                        "secondary-container": "#6cf8bb",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e1e2ec",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d8e2ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "on-tertiary-fixed": "#341100",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-dim": "#d8d9e3",
+                        "surface-container": "#ecedf7",
+                        "on-secondary-fixed": "#002113",
+                        "tertiary": "#994100",
+                        "on-surface": "#191b23",
+                        "on-tertiary-container": "#fffbff",
+                        "inverse-on-surface": "#eff0fa",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline-variant": "#c2c6d6",
+                        "surface-tint": "#005ac2",
+                        "inverse-surface": "#2e3038",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-background": "#191b23",
+                        "on-secondary-container": "#00714d",
+                        "primary-container": "#2170e4",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0058be",
+                        "secondary": "#006c49",
+                        "tertiary-container": "#c05400",
+                        "on-primary-fixed": "#001a42",
+                        "on-primary-fixed-variant": "#004395",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "background": "#f9f9ff",
+                        "surface-container-low": "#f2f3fd",
+                        "outline": "#727785",
+                        "surface": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "margin-desktop": "40px",
+                        "base": "4px",
+                        "margin-mobile": "20px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Manrope"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 0.5; }
+            100% { transform: scale(1.3); opacity: 0; }
+        }
+        .animate-pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes progress-slide {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .animate-progress {
+            animation: progress-slide 2s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center relative overflow-hidden font-body-md text-on-background">
+<!-- Abstract Ambient Background Image -->
+<div class="absolute inset-0 z-0 opacity-30 blur-3xl" data-alt="Abstract, soft-focus geometric shapes in shades of light blue and white, creating a soothing and modern technological background. The composition is airy and minimalistic, evoking a sense of calm computation and clean data processing within a bright corporate environment. The lighting is soft and diffused, matching a high-key light mode aesthetic. This imagery perfectly supports a feeling of advanced but approachable artificial intelligence working in the background." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0ugMbYxI9Xi70Wm2fncWB5FS-ZP5UZjL2rq_aBb1i2dEXnWIH6OE2CsXIpBNLJyMl4tT_H5h4v1QMu_k-9Mwj69-Z5pv34P8rnQ6DWuz6HHJeXx5xV6BHLPpiU-BPhm9KW3gbq26g4BH6fblr_5t0lSWajhl5icdD8aDGBQtZKproPvRHNi0m1xXarzY4YeacvxzFqL2xZDQZIm2TKsM7UYrTwKsnMal6fEn-65xQTX0sUSyhzV8ZdBeivoLEkA4ICmmrqat5RyOYg'); background-size: cover; background-position: center;">
+</div>
+<!-- Main Content Container -->
+<div class="relative z-10 flex flex-col items-center justify-center p-xl max-w-md w-full mx-margin-mobile">
+<!-- Central AI Animation Hub -->
+<div class="relative mb-xl w-32 h-32 flex items-center justify-center">
+<!-- Pulsing Rings -->
+<div class="absolute inset-0 rounded-full bg-primary-container/20 animate-pulse-ring"></div>
+<div class="absolute inset-4 rounded-full bg-primary-container/40 animate-pulse-ring" style="animation-delay: 0.5s;"></div>
+<!-- Core Icon -->
+<div class="relative z-10 w-20 h-20 bg-surface-container-lowest rounded-full shadow-[0_4px_20px_rgba(0,88,190,0.15)] flex items-center justify-center border border-surface-container-high">
+<span class="material-symbols-outlined text-primary text-[40px] animate-pulse" data-weight="fill" style="font-variation-settings: 'FILL' 1;">
+                    auto_awesome
+                </span>
+</div>
+</div>
+<!-- Typography -->
+<div class="text-center space-y-sm mb-lg">
+<h1 class="font-display-lg text-display-lg text-on-surface">Menyusun Strategimu...</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">AI sedang menganalisis profilmu...</p>
+</div>
+<!-- Progress Indicator -->
+<div class="w-full max-w-[240px] h-2 bg-surface-container-high rounded-full overflow-hidden relative shadow-inner">
+<div class="absolute top-0 left-0 h-full w-1/2 bg-gradient-to-r from-primary-fixed to-primary rounded-full animate-progress"></div>
+</div>
+<!-- Supportive Microcopy -->
+<div class="mt-xl text-center">
+<span class="inline-flex items-center gap-xs font-label-sm text-label-sm text-outline bg-surface-container px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+                Data Anda aman &amp; terenkripsi
+            </span>
+</div>
+</div>
+</body></html>

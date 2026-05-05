@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Allocato AI - Wizard Survey</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#424754",
+                        "on-tertiary-fixed-variant": "#783200",
+                        "inverse-primary": "#adc6ff",
+                        "secondary-fixed-dim": "#4edea3",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#fefcff",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#ffdbca",
+                        "secondary-container": "#6cf8bb",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e1e2ec",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d8e2ff",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "on-tertiary-fixed": "#341100",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-dim": "#d8d9e3",
+                        "surface-container": "#ecedf7",
+                        "on-secondary-fixed": "#002113",
+                        "tertiary": "#994100",
+                        "on-surface": "#191b23",
+                        "on-tertiary-container": "#fffbff",
+                        "inverse-on-surface": "#eff0fa",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline-variant": "#c2c6d6",
+                        "surface-tint": "#005ac2",
+                        "inverse-surface": "#2e3038",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-background": "#191b23",
+                        "on-secondary-container": "#00714d",
+                        "primary-container": "#2170e4",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0058be",
+                        "secondary": "#006c49",
+                        "tertiary-container": "#c05400",
+                        "on-primary-fixed": "#001a42",
+                        "on-primary-fixed-variant": "#004395",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "background": "#f9f9ff",
+                        "surface-container-low": "#f2f3fd",
+                        "outline": "#727785",
+                        "surface": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "margin-desktop": "40px",
+                        "base": "4px",
+                        "margin-mobile": "20px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Manrope"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm dark:shadow-none w-full sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-3 h-16 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</div>
+<span class="text-xl font-bold text-blue-600 dark:text-blue-400 font-display-lg text-display-lg" style="font-size: 20px;">Allocato AI</span>
+</div>
+<button class="w-10 h-10 rounded-full hover:bg-gray-50 dark:hover:bg-gray-800 flex items-center justify-center text-gray-500 dark:text-gray-400 transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-center justify-center p-6 md:p-12 relative overflow-hidden">
+<!-- Background Image Accent -->
+<div class="absolute inset-0 opacity-5 pointer-events-none z-0" data-alt="A soft, abstract geometric background featuring gentle waves of light blue and white. The composition is highly minimalistic, conveying a sense of calm, clarity, and modern corporate elegance. Smooth gradients transition seamlessly, creating a sophisticated depth without being distracting. The overall mood is optimistic and forward-looking." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0ugMbYxI9Xi70Wm2fncWB5FS-ZP5UZjL2rq_aBb1i2dEXnWIH6OE2CsXIpBNLJyMl4tT_H5h4v1QMu_k-9Mwj69-Z5pv34P8rnQ6DWuz6HHJeXx5xV6BHLPpiU-BPhm9KW3gbq26g4BH6fblr_5t0lSWajhl5icdD8aDGBQtZKproPvRHNi0m1xXarzY4YeacvxzFqL2xZDQZIm2TKsM7UYrTwKsnMal6fEn-65xQTX0sUSyhzV8ZdBeivoLEkA4ICmmrqat5RyOYg'); background-size: cover; background-position: center;">
+</div>
+<div class="w-full max-w-3xl z-10">
+<!-- Progress Indicator -->
+<div class="mb-12">
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-sm text-label-sm text-primary">Langkah 1 dari 3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Profil</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500 ease-in-out" style="width: 33.33%;"></div>
+</div>
+</div>
+<!-- Survey Content -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] p-8 md:p-12 border border-outline-variant/30">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">Ceritakan sedikit tentang dirimu</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Pilih status yang paling sesuai agar kami dapat memberikan rekomendasi terbaik.</p>
+<!-- Step 1: Status Selection -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
+<!-- Card 1: Selected State -->
+<label class="cursor-pointer relative group">
+<input checked="" class="peer sr-only" name="status" type="radio" value="mahasiswa"/>
+<div class="h-full p-6 rounded-xl border-2 border-primary bg-primary-fixed/20 shadow-sm transition-all flex flex-col items-center text-center gap-4">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="school" data-weight="fill" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;">school</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Mahasiswa</span>
+<div class="absolute top-4 right-4 text-primary">
+<span class="material-symbols-outlined" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;">check_circle</span>
+</div>
+</div>
+</label>
+<!-- Card 2: Unselected -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="status" type="radio" value="bekerja"/>
+<div class="h-full p-6 rounded-xl border border-outline-variant bg-surface hover:bg-surface-container-low hover:border-primary/50 transition-all flex flex-col items-center text-center gap-4">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-2 group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-3xl" data-icon="work">work</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Bekerja</span>
+</div>
+</label>
+<!-- Card 3: Unselected -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="status" type="radio" value="pengusaha"/>
+<div class="h-full p-6 rounded-xl border border-outline-variant bg-surface hover:bg-surface-container-low hover:border-primary/50 transition-all flex flex-col items-center text-center gap-4">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-2 group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-3xl" data-icon="storefront">storefront</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Pengusaha</span>
+</div>
+</label>
+</div>
+<!-- Action Area -->
+<div class="flex justify-end pt-6 border-t border-outline-variant/30">
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm py-4 px-8 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center gap-2 transform active:scale-[0.98]">
+                        Lanjut
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

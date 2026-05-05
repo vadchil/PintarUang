@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PintarUang">
+  <rect width="128" height="128" rx="32" fill="#0058be"/>
+  <circle cx="64" cy="64" r="40" fill="#d9e2ff"/>
+  <path d="M43 70c0 12 9 20 22 20 12 0 21-7 21-17 0-11-8-15-20-18-8-2-12-4-12-8 0-3 3-6 9-6 7 0 11 3 14 8l9-6c-4-8-12-13-22-13-12 0-21 7-21 17 0 11 8 15 20 18 8 2 12 4 12 8 0 4-4 7-10 7-7 0-12-3-15-9l-7-1Z" fill="#0058be"/>
+  <path d="M63 24h8v16h-8zM63 88h8v16h-8z" fill="#0058be"/>
+</svg>

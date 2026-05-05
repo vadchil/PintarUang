@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="PintarUang rekomendasi anggaran personal">
+  <rect width="1200" height="630" fill="#f9f9ff"/>
+  <rect x="70" y="70" width="1060" height="490" rx="42" fill="#ffffff" stroke="#dbe2f0"/>
+  <circle cx="962" cy="194" r="146" fill="#d9e2ff"/>
+  <circle cx="1036" cy="390" r="92" fill="#c7f0dc"/>
+  <g transform="translate(104 118)">
+    <rect width="82" height="82" rx="24" fill="#0058be"/>
+    <circle cx="41" cy="41" r="26" fill="#d9e2ff"/>
+    <path d="M28 45c0 8 6 13 15 13 8 0 14-5 14-12 0-7-5-10-14-12-5-1-8-3-8-5s2-4 6-4c5 0 8 2 10 6l6-4c-3-6-8-9-15-9-9 0-15 5-15 12 0 8 6 11 14 13 6 1 9 3 9 5 0 3-3 5-7 5-5 0-9-2-11-7l-4-1Z" fill="#0058be"/>
+    <path d="M40 16h5v11h-5zM40 56h5v11h-5z" fill="#0058be"/>
+  </g>
+  <text x="104" y="250" fill="#0058be" font-family="Arial, sans-serif" font-size="84" font-weight="800">PintarUang</text>
+  <text x="104" y="325" fill="#1d1b20" font-family="Arial, sans-serif" font-size="40" font-weight="700">Rekomendasi anggaran personal</text>
+  <text x="104" y="388" fill="#5e6675" font-family="Arial, sans-serif" font-size="28">Masukkan nominal, jawab survey singkat, lalu dapatkan alokasi dana yang mudah disesuaikan.</text>
+  <g transform="translate(104 450)">
+    <rect width="190" height="58" rx="29" fill="#d9e2ff"/>
+    <text x="31" y="38" fill="#003062" font-family="Arial, sans-serif" font-size="22" font-weight="700">AI budgeting</text>
+    <rect x="214" width="178" height="58" rx="29" fill="#c7f0dc"/>
+    <text x="246" y="38" fill="#003825" font-family="Arial, sans-serif" font-size="22" font-weight="700">History plan</text>
+    <rect x="416" width="184" height="58" rx="29" fill="#ffddb6"/>
+    <text x="451" y="38" fill="#5b2b00" font-family="Arial, sans-serif" font-size="22" font-weight="700">Grafik jelas</text>
+  </g>
+</svg>

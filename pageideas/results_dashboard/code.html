@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Allocato AI - Rencana Anggaranmu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-surface-variant": "#424754",
+                            "on-tertiary-fixed-variant": "#783200",
+                            "inverse-primary": "#adc6ff",
+                            "secondary-fixed-dim": "#4edea3",
+                            "error-container": "#ffdad6",
+                            "on-primary-container": "#fefcff",
+                            "surface-bright": "#f9f9ff",
+                            "tertiary-fixed": "#ffdbca",
+                            "secondary-container": "#6cf8bb",
+                            "on-error": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-primary": "#ffffff",
+                            "surface-variant": "#e1e2ec",
+                            "error": "#ba1a1a",
+                            "primary-fixed": "#d8e2ff",
+                            "on-secondary-fixed-variant": "#005236",
+                            "on-tertiary": "#ffffff",
+                            "surface-container-high": "#e6e7f2",
+                            "on-tertiary-fixed": "#341100",
+                            "primary-fixed-dim": "#adc6ff",
+                            "surface-dim": "#d8d9e3",
+                            "surface-container": "#ecedf7",
+                            "on-secondary-fixed": "#002113",
+                            "tertiary": "#994100",
+                            "on-surface": "#191b23",
+                            "on-tertiary-container": "#fffbff",
+                            "inverse-on-surface": "#eff0fa",
+                            "secondary-fixed": "#6ffbbe",
+                            "outline-variant": "#c2c6d6",
+                            "surface-tint": "#005ac2",
+                            "inverse-surface": "#2e3038",
+                            "on-secondary": "#ffffff",
+                            "surface-container-highest": "#e1e2ec",
+                            "on-background": "#191b23",
+                            "on-secondary-container": "#00714d",
+                            "primary-container": "#2170e4",
+                            "surface-container-lowest": "#ffffff",
+                            "primary": "#0058be",
+                            "secondary": "#006c49",
+                            "tertiary-container": "#c05400",
+                            "on-primary-fixed": "#001a42",
+                            "on-primary-fixed-variant": "#004395",
+                            "tertiary-fixed-dim": "#ffb690",
+                            "background": "#f9f9ff",
+                            "surface-container-low": "#f2f3fd",
+                            "outline": "#727785",
+                            "surface": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "xl": "32px",
+                            "lg": "24px",
+                            "xs": "4px",
+                            "gutter": "16px",
+                            "sm": "8px",
+                            "margin-desktop": "40px",
+                            "base": "4px",
+                            "margin-mobile": "20px",
+                            "md": "16px"
+                    },
+                    "fontFamily": {
+                            "display-lg": ["Manrope"],
+                            "caption": ["Manrope"],
+                            "body-md": ["Manrope"],
+                            "body-lg": ["Manrope"],
+                            "label-sm": ["Manrope"],
+                            "headline-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                            "display-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                            "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                            "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32 md:pb-0">
+<!-- TopAppBar (Hidden on mobile) -->
+<header class="hidden md:flex justify-between items-center w-full px-6 py-3 h-16 bg-white dark:bg-gray-900 shadow-sm dark:shadow-none docked full-width top-0 border-b border-gray-100 dark:border-gray-800 z-50 sticky">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-manrope font-semibold text-xl font-bold text-blue-600 dark:text-blue-400">Allocato AI</span>
+</div>
+<nav class="flex gap-lg items-center">
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-transform duration-150 rounded-lg px-3 py-2 flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-transform duration-150 rounded-lg px-3 py-2 flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-sm text-label-sm">History</span>
+</a>
+<a class="text-blue-700 dark:text-blue-300 font-bold bg-blue-50 dark:bg-blue-900/30 rounded-lg px-3 py-2 flex items-center gap-xs scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-sm text-label-sm">Insights</span>
+</a>
+<a class="text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-transform duration-150 rounded-lg px-3 py-2 flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<div class="flex items-center">
+<button class="p-2 rounded-full hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-400 transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<!-- Header Section -->
+<div class="mb-xl flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-sm">Rencana Anggaranmu</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Berdasarkan profil dan tujuan traveling kamu, AI kami telah menyusun alokasi dana optimal untuk bulan ini.</p>
+</div>
+<div class="flex gap-sm">
+<button class="flex items-center gap-sm px-md py-sm bg-surface-container-high text-on-surface hover:bg-surface-dim rounded-lg transition-colors font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[20px]">share</span>
+                    Share
+                </button>
+<button class="flex items-center gap-sm px-md py-sm bg-primary text-on-primary hover:bg-primary-fixed-variant rounded-lg transition-colors shadow-sm font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[20px]">save</span>
+                    Simpan Anggaran
+                </button>
+</div>
+</div>
+<!-- Dashboard Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<!-- Left Column: Budget Summary & Chart -->
+<div class="lg:col-span-7 flex flex-col gap-lg">
+<!-- Total Budget Card -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-container-high relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="relative z-10">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs">Total Anggaran Bulan Ini</p>
+<div class="flex items-baseline gap-sm mb-md">
+<span class="font-display-lg text-display-lg text-primary">Rp 5.000.000</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mb-sm">
+<div class="bg-primary h-2 rounded-full" style="width: 100%"></div>
+</div>
+<div class="flex justify-between text-caption font-caption text-on-surface-variant">
+<span>01 Okt - 31 Okt 2023</span>
+<span class="text-secondary font-medium flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                                Validated by AI
+                            </span>
+</div>
+</div>
+</div>
+<!-- Visual Breakdown (Chart Area) -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-container-high flex flex-col items-center justify-center min-h-[400px]">
+<h3 class="font-headline-md text-headline-md text-on-surface self-start w-full mb-md">Alokasi Dana</h3>
+<!-- Decorative Chart Illustration using available image -->
+<div class="w-full h-64 rounded-lg overflow-hidden mb-lg relative group">
+<img alt="Abstract representation of budget allocation." class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" data-alt="A modern, abstract digital illustration representing financial data and budget allocation. The image features smooth, flowing geometric shapes and soft gradients in shades of primary blue, teal, and warm accent colors against a clean, light surface background. The composition suggests growth, balance, and structured financial planning, maintaining a bright, optimistic, and corporate modern aesthetic consistent with a financial wellness app." src="https://lh3.googleusercontent.com/aida/ADBb0ugMbYxI9Xi70Wm2fncWB5FS-ZP5UZjL2rq_aBb1i2dEXnWIH6OE2CsXIpBNLJyMl4tT_H5h4v1QMu_k-9Mwj69-Z5pv34P8rnQ6DWuz6HHJeXx5xV6BHLPpiU-BPhm9KW3gbq26g4BH6fblr_5t0lSWajhl5icdD8aDGBQtZKproPvRHNi0m1xXarzY4YeacvxzFqL2xZDQZIm2TKsM7UYrTwKsnMal6fEn-65xQTX0sUSyhzV8ZdBeivoLEkA4ICmmrqat5RyOYg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<!-- Overlay Legend items -->
+<div class="absolute bottom-md left-md right-md flex justify-around gap-xs bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg shadow-sm border border-surface-container-high">
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="font-caption text-caption text-on-surface">Kebutuhan (50%)</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+<span class="font-caption text-caption text-on-surface">Keinginan (20%)</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-tertiary"></div>
+<span class="font-caption text-caption text-on-surface">Tabungan (15%)</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-inverse-primary"></div>
+<span class="font-caption text-caption text-on-surface">Traveling (15%)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: AI Insights & Manual Adjustment -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<!-- AI Reasoning Card (Bento Style) -->
+<div class="bg-primary-fixed/30 rounded-xl p-lg border border-primary-fixed-dim relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-primary-container/20 rounded-full blur-2xl group-hover:bg-primary-container/40 transition-colors"></div>
+<div class="flex items-start gap-md relative z-10">
+<div class="p-sm bg-primary-container text-on-primary-container rounded-lg shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[24px]">auto_awesome</span>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-surface font-bold mb-xs">Rekomendasi AI</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                Karena kamu mahasiswa yang mau traveling akhir tahun, kami memprioritaskan tabungan dan dana jalan-jalan, sambil tetap menyisihkan uang untuk ngopi santai di akhir pekan.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Manual Adjust Sliders -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-container-high flex-1">
+<div class="flex items-center justify-between mb-lg">
+<h3 class="font-headline-md text-headline-md text-on-surface">Sesuaikan Alokasi</h3>
+<button class="text-primary font-label-sm text-label-sm hover:underline">Reset</button>
+</div>
+<div class="flex flex-col gap-md">
+<!-- Category: Needs -->
+<div class="flex flex-col gap-xs">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">shopping_cart</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Kebutuhan Pokok</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">Rp 2.500.000</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">remove</span></button>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full relative">
+<div class="absolute left-0 top-0 h-full bg-primary rounded-full" style="width: 50%;"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-5 h-5 bg-white rounded-full shadow-md border border-surface-container cursor-pointer" style="left: 50%; transform: translate(-50%, -50%);"></div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+<!-- Category: Wants -->
+<div class="flex flex-col gap-xs mt-sm">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container/30 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">local_cafe</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Keinginan (Ngopi, dll)</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">Rp 1.000.000</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">remove</span></button>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full relative">
+<div class="absolute left-0 top-0 h-full bg-secondary-container rounded-full" style="width: 20%;"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-5 h-5 bg-white rounded-full shadow-md border border-surface-container cursor-pointer" style="left: 20%; transform: translate(-50%, -50%);"></div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+<!-- Category: Savings -->
+<div class="flex flex-col gap-xs mt-sm">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">savings</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Tabungan Darurat</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">Rp 750.000</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">remove</span></button>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full relative">
+<div class="absolute left-0 top-0 h-full bg-tertiary rounded-full" style="width: 15%;"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-5 h-5 bg-white rounded-full shadow-md border border-surface-container cursor-pointer" style="left: 15%; transform: translate(-50%, -50%);"></div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+<!-- Category: Traveling -->
+<div class="flex flex-col gap-xs mt-sm">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-inverse-primary/30 text-on-primary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">flight_takeoff</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Dana Traveling</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">Rp 750.000</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">remove</span></button>
+<div class="flex-1 h-3 bg-surface-container-highest rounded-full relative">
+<div class="absolute left-0 top-0 h-full bg-inverse-primary rounded-full" style="width: 15%;"></div>
+<div class="absolute top-1/2 -translate-y-1/2 w-5 h-5 bg-white rounded-full shadow-md border border-surface-container cursor-pointer" style="left: 15%; transform: translate(-50%, -50%);"></div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-dim flex items-center justify-center text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-white/90 dark:bg-gray-900/90 backdrop-blur-md font-manrope text-[11px] font-medium text-blue-600 dark:text-blue-400 docked full-width bottom-0 rounded-t-2xl border-t border-gray-100 dark:border-gray-800 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 hover:text-blue-500 transition-colors Active: scale-90 transition-all">
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1.5 w-16" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span>Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1.5 w-16" href="#">
+<span class="material-symbols-outlined mb-1">history</span>
+<span>History</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-xl px-3 py-1.5 w-16 scale-90" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-bold">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-3 py-1.5 w-16" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>
